@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        .container{
+            background-color: bisque;
+        }
+        ul{
+            display: inline;
+        }
+        ul li{
+            display: inline-flex;
+            padding: 30px;
+        
+        }
+
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base page</title>
+</head>
+<body>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="{% url 'home'}">Home</a></li>
+                    <li><a href="{% url 'regist_std'}">Register Student</a></li>
+                    <li><a href="{% url 'fetch_std'}">Student Details</a></li>
+                    <li><a href="{% url 'signup' %}">Sign Up</a></li>
+                    <li><a href="{% url 'login' %}">Login</a></li>
+                    <li><a href="{% url 'logout' %}">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+        {% block content %}
+
+        {% endblock %}
+
+    
+</body>
+</html>

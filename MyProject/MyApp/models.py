@@ -7,3 +7,5 @@ class student(models.Model):
     email = models.EmailField()
     regno = models.CharField()
     age = models. IntegerField()
+    def __str__(self):
+        return self.firstname

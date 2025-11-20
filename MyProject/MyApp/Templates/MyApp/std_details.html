@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <thead>Student Details</thead>
+        <tr>
+            <th>firstname</th>
+            <th>secondname</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Registration Number</th>
+            <th>Actions</th>
+        </tr>
+        {%  for data in std_data  %}
+        <tr>
+            <td> {{ data.firstname }} </td>
+            <td>{{ data.secondname }}</td>
+            <td>{{ data.emal }}</td>
+            <td>{{ data.age }}</td>
+            <td>{{ data.regno }}</td>
+            <td><a href="{% url 'updatestd' data.pk %}">Update</a></td>
+            <td><a href="{% url 'deletestd' data.pk %}">delete</a>
+        </tr>
+        {% endfor %}
+    </table>
+    
+</body>
+</html>

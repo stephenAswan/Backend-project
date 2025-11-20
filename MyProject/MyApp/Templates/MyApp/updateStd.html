@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Update Student Details</h1>
+    {% csrf_token %}
+    <form action="" method="post"></form>
+    <label for="firstname">FirstName</label>
+    <input type="text"name='firstname'value="{{stud.firstname}}"><br>
+    <label for="secondname">SecondName</label>
+    <input type="text"name='secondname'value="{{stud.secondname}}"><br>
+    <label for="email">Email</label>
+    <input type="email"name='email'value="{{stud.email}}"><br>
+    <label for="age">Age</label>
+    <input type="number"name='age'value="{{stud.age}}"><br>
+    <label for="regno">Registration Number</label>
+    <input type="text"name='regno'value="{{stud.regno}}"><br>
+    <button type="submit">submit</button>
+    
+</body>
+</html>
